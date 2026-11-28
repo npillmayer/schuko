@@ -1,6 +1,6 @@
 module github.com/npillmayer/schuko
 
-go 1.23
+go 1.27.4
 
 require (
 	github.com/davecgh/go-spew v1.1.1
